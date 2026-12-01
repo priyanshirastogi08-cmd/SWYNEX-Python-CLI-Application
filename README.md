@@ -20,3 +20,11 @@ SWYNEX-Python-CLI-Application/
 ├── validators.py    # Input validation functions and ValidationError
 ├── expenses.json    # Local JSON data store
 └── README.md        # Project documentation
+```
+---
+
+## Author
+
+**Priyanshi Rastogi**  
+B.Tech in Computer Science and Engineering, IIIT Pune  
+- GitHub: [@priyanshirastogi08-cmd](https://github.com/priyanshirastogi08-cmd)
